@@ -1,1 +1,1 @@
-## Installation proccess
+## Installation process
