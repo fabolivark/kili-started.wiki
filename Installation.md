@@ -11,7 +11,7 @@ To install Pilothouse execute the command
 
      `npm install -g pilothouse`
 
-### Set up pilotehouse project
+### Set up Pilothouse project
 
 Initialize the system using `pilothouse up`. The first time you start Pilothouse, your system will need to download the Docker containers, which may take quite a while, depending on the speed of your internet connection.
 
