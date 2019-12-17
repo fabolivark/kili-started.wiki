@@ -45,7 +45,7 @@ Open your favorite text editor and look for `.env`file. You will need to set it 
     DB_NAME=database_name
     DB_USER=database_user
     DB_PASSWORD=database_password
-    DB_HOST=mysql
+    # DB_HOST=mysql
     # DB_PREFIX=wp_
     # AUTOMATIC_UPDATER_DISABLED=true
     # DISABLE_WP_CRON=false
